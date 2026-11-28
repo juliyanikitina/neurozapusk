@@ -9,3 +9,5 @@
 .work-card p,.optional>p:last-child,.process-list p,.team-grid p,.faq p,.audience .muted,.section-head>p{font-size:16px}.eyebrow{font-size:14px}.contact-alt{font-size:14px}.brand small{font-size:12px}
 
 @media(min-width:1051px){.hero{padding-top:55px}}
+
+.optional-app{padding:28px;border:1px solid #c99c59a6;border-left:4px solid var(--gold);background:linear-gradient(115deg,#b5883926,#b5883907);box-shadow:0 0 35px #c4943f0b;gap:24px}.optional-app .eyebrow{color:#f2cc88}.optional-app h3{font-size:clamp(32px,3.2vw,42px);line-height:1.1;color:#f1cd8d;margin-bottom:18px}.optional-app p{font-size:16px;color:var(--paper);margin-bottom:16px}.optional-app .app-note{font-size:14px;color:var(--muted);margin-bottom:0}@media(max-width:700px){.optional-app{padding:23px 20px;gap:18px}.optional-app h3{font-size:34px}.optional-app p{font-size:16px}.optional-app .app-note{font-size:15px}}
