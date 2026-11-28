@@ -90,9 +90,7 @@
 @media(max-width:1050px){.producer-case-featured{grid-column:auto}.vera-feature-media{grid-template-columns:1fr 1.1fr}.vera-team-photo{min-height:270px}.vera-school{padding:20px 15px}.vera-school .case-metric strong{font-size:39px}.vera-school .case-kind{font-size:9px}.producer-case-featured .case-ab{grid-template-columns:1fr;gap:12px}}
 @media(max-width:700px){.launch-explanation .app-option{grid-template-columns:80px 1fr;gap:16px;padding:18px 16px}.app-option>img{width:80px;height:125px}.app-option h3{font-size:28px;line-height:1.05}.app-option p:not(.eyebrow){font-size:12px}.app-option p.app-note{font-size:10px}.app-option .eyebrow{font-size:9px}.vera-team-photo{min-height:250px}.vera-school{padding:18px 12px}.vera-school .case-metric strong{font-size:34px}.vera-school .case-metric span{font-size:9px}.vera-school .case-kind{font-size:8px}.vera-stats-caption{font-size:8px}.vera-team-photo img{width:auto;height:230%;max-width:none;left:50%;top:-2%;transform:translateX(-36%)}}
 
-.instagram-header-shot{display:block;background:var(--paper);border-bottom:1px solid var(--line)}.instagram-header-shot img{display:block;width:100%;height:auto}.case-body .blogger-audience{font-size:11px;color:var(--gold);margin:-3px 0 14px}
-
-.brand img.brand-wordmark{width:270px;height:auto}.footer .brand img.brand-wordmark{width:230px}@media(max-width:700px){.brand img.brand-wordmark{width:196px}.header{gap:10px}.header nav{gap:10px}.footer .brand img.brand-wordmark{width:196px}}
+.instagram-header-shot{display:block;background:var(--paper);border-bottom:1px solid var(--line)}.instagram-header-shot img{display:block;width:100%;height:auto}.case-body .blogger-audience{font-size:11px;color:var(--gold);margin:-3px 0 14px}@media(max-width:700px){.header{gap:10px}.header nav{gap:10px}}
 
 /* Stronger gold accents and the two experts side by side under their photo. */
 h2:after{height:4px;width:132px;background:linear-gradient(90deg,#b77d28,#ffe7a6 28%,#fff1bd 52%,#edbc5e 82%,#b77d28);box-shadow:0 0 6px #ffdc8390,0 0 18px #e9b75260;border-radius:4px;margin-top:17px}
@@ -108,3 +106,5 @@ h2:after{height:4px;width:132px;background:linear-gradient(90deg,#b77d28,#ffe7a6
 .vera-team-photo img{width:140%;height:auto;max-width:none;left:-5%;top:-2%;transform:none}@media(max-width:700px){.vera-team-photo img{width:auto;height:230%;left:50%;top:-2%;transform:translateX(-36%)}}
 
 .case-body .case-kind{color:var(--gold)}
+
+.brand{gap:9px}.brand img.brand-symbol{width:30px;height:17px}.brand span{font-size:14px;letter-spacing:1.1px}@media(max-width:700px){.brand{gap:7px}.brand img.brand-symbol{width:27px;height:15px}.brand span{font-size:12px;letter-spacing:.7px}}
