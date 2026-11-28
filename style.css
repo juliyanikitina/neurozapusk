@@ -125,3 +125,16 @@
 .brand-mark{width:54px;height:34px;border:0;border-radius:0;background:none;flex-shrink:0}
 .brand-mark img{width:54px;height:auto;border-radius:0}
 @media(max-width:700px){.brand-mark{width:44px;height:30px}.brand-mark img{width:44px}}
+
+/* Gold glass illustrations continue the approved carousel's materials and light. */
+.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.work-card--illustrated{display:grid;grid-template-columns:165px minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:22px;padding:30px 28px;border-radius:18px;border-color:#be914e70;background:radial-gradient(ellipse at 8% 38%,#bb7f2921,transparent 62%),linear-gradient(145deg,#272117,#181714 74%);box-shadow:inset 0 1px #ffe5a91a,0 18px 40px #0002;min-width:0}
+.work-visual{display:grid;place-items:center;grid-column:1;grid-row:1/span 3;align-self:center;position:relative;min-width:0;isolation:isolate}
+.work-visual:before{content:"";position:absolute;inset:22% 0 5%;border-radius:50%;background:radial-gradient(ellipse,#cb8b3621,transparent 68%);z-index:-1}
+.work-visual img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:0;filter:drop-shadow(0 10px 14px #0005)}
+.work-card--illustrated h3,.work-card--illustrated>p,.work-card--illustrated .card-foot{grid-column:2;min-width:0}
+.work-card--illustrated h3{font-size:34px;line-height:1.1;margin:0 0 17px}
+.work-card--illustrated>p{font-size:15px;line-height:1.75;margin:0 0 24px}
+.work-card--illustrated .card-foot{align-self:end;margin-top:0;font-size:12px;line-height:1.6}
+@media(max-width:1050px){.work-grid{grid-template-columns:1fr}.work-card--illustrated{grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:700px){.work-grid{gap:18px}.work-card--illustrated{display:flex;flex-direction:column;padding:25px 24px}.work-visual{align-self:center;width:min(100%,270px);margin:-12px auto 6px}.work-visual img{height:210px;width:100%}.work-card--illustrated h3{font-size:34px;margin-bottom:16px}.work-card--illustrated>p{font-size:16px;line-height:1.75;margin-bottom:24px}.work-card--illustrated .card-foot{align-self:stretch;font-size:13px;margin-top:auto}}
