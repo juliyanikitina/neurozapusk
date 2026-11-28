@@ -93,3 +93,8 @@
 .instagram-header-shot{display:block;background:var(--paper);border-bottom:1px solid var(--line)}.instagram-header-shot img{display:block;width:100%;height:auto}.case-body .blogger-audience{font-size:11px;color:var(--gold);margin:-3px 0 14px}
 
 .brand img.brand-wordmark{width:270px;height:auto}.footer .brand img.brand-wordmark{width:230px}@media(max-width:700px){.brand img.brand-wordmark{width:196px}.header{gap:10px}.header nav{gap:10px}.footer .brand img.brand-wordmark{width:196px}}
+
+/* Stronger gold accents and the two experts side by side under their photo. */
+h2:after{height:4px;width:132px;background:linear-gradient(90deg,#b77d28,#ffe7a6 28%,#fff1bd 52%,#edbc5e 82%,#b77d28);box-shadow:0 0 6px #ffdc8390,0 0 18px #e9b75260;border-radius:4px;margin-top:17px}
+.team-grid{grid-template-columns:1fr 1fr;gap:0}.team-grid article{border-top:0;padding:0 36px 0 0}.team-grid article+article{border-left:2px solid var(--gold);padding:0 0 0 36px}.team-grid h3{margin-bottom:10px}.team-grid .role{margin-bottom:13px;font-size:12px;line-height:1.5;color:var(--gold)}
+@media(max-width:700px){h2:after{width:118px;height:4px;margin-top:15px}.team-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}.team-grid article{padding:0 15px 0 0}.team-grid article+article{padding:0 0 0 15px}.team-grid h3{font-size:27px;line-height:1.04;min-height:57px}.team-grid .role{font-size:10px;line-height:1.55;min-height:47px;margin-bottom:10px}.team-grid article>p:not(.role){font-size:11px;line-height:1.65}.team-grid .social-links{gap:6px}.team-grid .social-links a{font-size:10px;padding:5px 8px;gap:5px}.team-grid .social-links svg{width:14px;height:14px}}
