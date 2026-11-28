@@ -42,3 +42,19 @@
 .story-gallery>a{scroll-snap-align:start}
 @media(max-width:1050px){.case-carousel{--case-width:72%}}
 @media(max-width:700px){.case-carousel{--case-gap:16px;--case-width:90%}.case-carousel-tools{align-items:flex-end;gap:10px;margin-bottom:18px}.case-carousel-hint{font-size:12px;max-width:130px}.case-carousel-navigation{gap:8px}.case-carousel-count{font-size:12px;min-width:48px}.case-arrow{width:40px;height:40px}.case-track .producer-case-featured h3{font-size:38px}}
+
+.case-portrait-alena img{object-position:center top}
+
+/* Compact portraits use a circular viewport; original source stories remain in the case details. */
+.producer-case:not(.producer-case-featured) .case-portrait{position:relative;width:168px;height:168px;margin:28px auto 0;border:1px solid var(--gold);border-radius:50%;background:var(--bg);box-shadow:0 0 0 7px #d6ac6512}
+.producer-case:not(.producer-case-featured) .case-portrait img{position:absolute;left:var(--portrait-left,50%);top:var(--portrait-top,0);width:var(--portrait-width,100%);max-width:none;height:auto;aspect-ratio:auto;transform:translateX(-50%);object-fit:initial;border-radius:0}
+.case-portrait-alena{--portrait-width:164%;--portrait-top:-54%;--portrait-left:32%}
+.case-portrait-irina{--portrait-width:170%;--portrait-top:-42%}
+.case-portrait-konstantin{--portrait-width:150%;--portrait-top:-70%;--portrait-left:42%}
+.case-track .producer-case-featured .vera-portrait img{height:330px;aspect-ratio:auto;object-fit:contain;object-position:center}
+@media(max-width:700px){.producer-case:not(.producer-case-featured) .case-portrait{width:140px;height:140px;margin-top:25px}.case-track .producer-case-featured .vera-portrait img{height:290px}}
+.case-portrait-kristina{--portrait-width:150%;--portrait-top:-5%}
+.case-portrait-julia{--portrait-width:140%;--portrait-top:-3%;--portrait-left:65%}
+.producer-case{border-radius:18px}
+.producer-case:not(.producer-case-featured) .case-kind,.producer-case:not(.producer-case-featured) h3,.producer-case:not(.producer-case-featured) .case-metric{text-align:center}
+.producer-case:not(.producer-case-featured) .case-metric{align-items:center}
