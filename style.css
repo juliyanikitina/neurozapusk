@@ -108,3 +108,7 @@ h2:after{height:4px;width:132px;background:linear-gradient(90deg,#b77d28,#ffe7a6
 .case-body .case-kind{color:var(--gold)}
 
 .brand{gap:9px}.brand img.brand-symbol{width:30px;height:17px}.brand span{font-size:14px;letter-spacing:1.1px}@media(max-width:700px){.brand{gap:7px}.brand img.brand-symbol{width:27px;height:15px}.brand span{font-size:12px;letter-spacing:.7px}}
+
+.brand span{color:var(--gold)}
+.launch-explanation .app-option{grid-template-columns:180px 1fr}.app-option>img{width:180px;height:200px}.app-option .eyebrow{color:#ffe36e;font-size:11px;font-weight:700;letter-spacing:1.5px}
+@media(max-width:700px){.launch-explanation .app-option{grid-template-columns:104px minmax(0,1fr);gap:15px}.app-option>img{width:104px;height:180px}.app-option h3{font-size:26px}.app-option .eyebrow{color:#ffe36e;font-size:10px;letter-spacing:1px}}
