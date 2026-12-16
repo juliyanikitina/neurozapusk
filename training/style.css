@@ -21,3 +21,71 @@
 @media(max-width:1100px){.advanced-card>.app-visual,.advanced-card>.creative-visual,.advanced-card>.site-studio{height:310px}}
 @media(max-width:800px){.advanced-card>.app-visual,.advanced-card>.creative-visual,.advanced-card>.site-studio{height:350px}}
 @media(max-width:520px){.advanced-card>.app-visual,.advanced-card>.creative-visual,.advanced-card>.site-studio{height:245px}.site-studio .website-links{font-size:9px;bottom:7px;right:9px}}
+/* Kristina's review: visible outcomes, a single program route, clear enrollment. */
+.hero h1{font-size:clamp(43px,5.1vw,76px);line-height:1.04;letter-spacing:-.04em}
+.hero-subtitle{max-width:560px;font-size:19px;line-height:1.65;color:#d4c6b5}
+.hero-program-link{display:block;color:#bda077;margin-top:20px;font-size:14px;width:max-content;border-bottom:1px solid #a9895555}
+.audience-v5{padding-block:65px 80px;border-top:1px solid var(--line)}
+.audience-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.audience-cards article{padding:30px;border:1px solid #b68b4d55;background:linear-gradient(145deg,#2c1f1d,#171213);border-radius:8px;display:flex;flex-direction:column}
+.audience-number{font:500 42px/1 Bahnschrift,Arial,sans-serif;color:#c39b60;display:block;margin-bottom:28px}
+.audience-cards h3{font-size:27px;color:#edddbd;margin-bottom:17px;line-height:1.2}
+.audience-cards p{font-size:17px;line-height:1.7;flex:1;margin-bottom:24px}
+.audience-cards article>span:last-child{font-size:12px;color:#b99a69;border-top:1px solid #a8855433;padding-top:16px}
+.program-routes{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.program-routes a{display:flex;gap:15px;align-items:center;font-size:12px;color:#bba88b;padding:12px 16px;border:1px solid #9d7e4f66;border-radius:5px;background:#231b1a}
+.program-routes b{color:#ebc98e;font-size:14px;font-weight:600}
+.program-section .advanced{padding-bottom:50px}
+.program-section .launch-detail{padding:40px 0 0;margin-inline:auto;max-width:calc(1200px - 84px)}
+.module-result{border:1px solid #b3915b66;border-left:3px solid #e2bd79;border-radius:5px;background:linear-gradient(110deg,#3b2b21,#281d1b);padding:19px 20px;margin-top:22px;text-align:left}
+.module-result>span{display:block;letter-spacing:.13em;font-size:10px;font-weight:700;color:#e5c181;margin-bottom:10px}
+.module-result p{font-size:18px!important;line-height:1.6!important;color:#f0e2c9!important;margin:0!important;max-width:none!important}
+.skill-card>.module-result{margin:18px 22px 0;flex:0}
+.skill-card>.day-label{font-size:9px;letter-spacing:.045em;margin-bottom:14px}
+.module-lessons{margin:18px 22px 0;text-align:left}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.module-lessons summary{font-size:13px;color:#c1a77e;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:10px 0}
+.module-lessons summary:after,.faq summary:after{content:'+';font:400 24px/1 Arial,sans-serif;color:#cba970;flex-shrink:0}
+.module-lessons[open] summary:after,.faq details[open] summary:after{content:'−'}
+.module-lessons ul{margin:12px 0 0}.module-lessons li{font-size:15px}
+.advanced-card .module-copy{flex:1;display:flex;flex-direction:column}
+.advanced-card .module-result{margin-top:auto}
+.advanced-card .module-copy>p{margin-bottom:20px}
+.advanced-card .day-label,.monetization-card .day-label{font-size:10px}
+.launch-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:23px}
+.launch-steps article{border-top:1px solid #a7804e77;padding-top:20px}
+.launch-steps b{font-size:13px;color:#b8935d}.launch-steps h3{font-size:23px;color:#e7d4b0;margin:13px 0}
+.launch-steps p{font-size:16px}
+.launch-detail>.module-result{margin-top:30px}
+.pricing-notes b{font-weight:500;color:#e0c28f;font-size:15px}
+.booking{padding-block:65px;display:grid;grid-template-columns:1.2fr 1fr;gap:70px;align-items:center}
+.booking h2{margin-bottom:23px}.booking p:not(.eyebrow){font-size:17px;max-width:580px}
+.booking-action{text-align:center}.booking-action .small-note{font-size:12px!important;margin-top:17px}
+.gift-section{background:radial-gradient(ellipse at 20% 30%,#79482340,transparent 58%),#1c1413;border-block:1px solid #b08a4d33;padding-block:55px}
+.gift-layout{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:70px}
+.gift-scene{position:relative;max-width:450px;margin:auto}
+.gift-scene>img{width:100%;height:auto;mix-blend-mode:screen}
+.gift-scene>strong{display:block;text-align:center;font:500 96px/.9 Bahnschrift,Arial,sans-serif;color:#edcf91;letter-spacing:-.05em;margin-top:-30px;position:relative}
+.gift-scene>strong span{display:block;font:400 23px/1.5 Arial,sans-serif;letter-spacing:.08em;margin-top:10px}
+.gift-layout h2{margin-bottom:25px}.gift-layout p{font-size:18px;line-height:1.7}
+.gift-benefits{list-style:none;padding:0;margin:24px 0}.gift-benefits li{padding-left:23px;position:relative;font-size:17px;color:#d9c5a5;margin-bottom:14px;line-height:1.5}
+.gift-benefits li:before{content:'✓';position:absolute;left:0;color:#d7ad69;font-size:13px}
+.gift-layout .small-note{font-size:13px;color:#a89072}
+.launch-cases{padding-top:80px}
+.learning{padding-block:65px}.learning-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}
+.learning-grid article{border-top:1px solid #a8804a77;padding-top:20px}.learning-grid article>span{font-size:12px;color:#b18c52}
+.learning-grid h3{font-size:25px;margin:17px 0;color:#ead6b0}.learning-grid p{font-size:17px;line-height:1.7}
+.learning-specs{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:38px;border:1px solid #a3804a44;padding:24px;background:#1f1716;border-radius:6px}
+.learning-specs b{display:block;font-size:17px;color:#ecd5ab;margin-bottom:10px}.learning-specs span{font-size:13px;color:#bba88d;line-height:1.7}
+.learning>.small-note{margin-top:18px}
+.schedule-section{background:linear-gradient(110deg,#34201e,#1b1414);border-block:1px solid #ac835133;padding-block:65px}
+.schedule-layout{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.schedule-layout h2{margin-bottom:25px}.schedule-layout p{font-size:17px;line-height:1.7}
+.schedule-points article{border-bottom:1px solid #b8925633;padding:19px 0}.schedule-points article:first-child{padding-top:0}.schedule-points b{color:#ead4af;font-size:21px;font-weight:500}.schedule-points p{font-size:16px;margin-top:10px}
+.about-grid article{border:1px solid #b28a4f55;background:linear-gradient(145deg,#2a1e1b,#171212);padding:30px;border-radius:8px}
+.author-proof{margin:25px 0;padding:19px 0;border-block:1px solid #a6824b44}.author-proof strong{display:block;font:500 33px/1.2 Bahnschrift,Arial,sans-serif;color:#e6c487;margin-bottom:8px}.author-proof span{display:block;color:#bfa989;font-size:13px;line-height:1.7}.author-teaches{color:#decaab!important}
+.faq{padding-block:20px 70px}.faq-list{border-top:1px solid #ac844f55}.faq details{border-bottom:1px solid #ac844f55;padding:0 6px}.faq summary{display:flex;justify-content:space-between;gap:28px;align-items:center;padding:24px 0;color:#eddbbd;font-size:22px;line-height:1.4}.faq details>p{max-width:850px;padding:0 45px 26px 0;font-size:17px;line-height:1.8}
+:is(summary,a,button):focus-visible{outline:2px solid #eed39b;outline-offset:6px}
+@media(max-width:1100px){.hero-subtitle{font-size:17px}.audience-cards article{padding:24px}.audience-cards h3{font-size:24px}.audience-cards p{font-size:16px}.program-section .launch-detail{max-width:calc(100% - 60px)}.booking{gap:35px}.gift-layout{gap:30px}.launch-steps{grid-template-columns:1fr 1fr}.learning-grid{gap:25px}.learning-grid h3{font-size:23px}.schedule-layout{gap:45px}}
+@media(max-width:800px){.hero h1{font-size:clamp(42px,8.5vw,67px)}.hero-program-link{margin-inline:auto}.hero-subtitle{margin-inline:auto}.audience-cards{grid-template-columns:1fr}.audience-cards article{padding:28px}.audience-number{margin-bottom:16px}.audience-cards h3{font-size:29px}.audience-cards p{font-size:18px}.program-routes a{flex:1;min-width:170px;flex-direction:column;align-items:flex-start;gap:8px}.module-result p{font-size:19px!important}.learning-grid{grid-template-columns:1fr}.learning-grid article{padding-top:16px}.learning-grid h3{font-size:27px;margin:12px 0}.learning-specs{grid-template-columns:1fr;gap:23px}.booking{grid-template-columns:1fr;gap:30px}.booking-action{text-align:left}.gift-layout{grid-template-columns:1fr;gap:35px}.gift-scene{max-width:320px}.schedule-layout{grid-template-columns:1fr;gap:30px}.about-grid{gap:25px}.about-grid article{padding:25px}.author-proof strong{font-size:30px}}
+@media(max-width:520px){.hero h1{font-size:clamp(36px,10.4vw,51px)}.hero-subtitle{font-size:17px}.hero-subtitle br{display:none}.audience-v5{padding-block:40px 50px}.audience-cards{gap:18px}.audience-cards article{padding:25px}.audience-cards h3{font-size:28px}.audience-cards p{font-size:17px}.program-routes{gap:9px}.program-routes a{width:100%;min-width:0;flex-basis:100%;flex-direction:row;align-items:center;justify-content:space-between;padding:11px 12px;font-size:10px}.program-routes b{font-size:13px}.skill-card>.day-label{font-size:9px;margin-inline:20px}.skill-card>.module-result{margin:18px 20px 0}.module-result{padding:17px}.module-result p{font-size:17px!important}.module-lessons{margin-inline:20px}.module-lessons .module-points{width:100%}.program-section .advanced{padding-top:50px}.program-section .launch-detail{max-width:calc(100% - 44px);padding-top:15px}.launch-steps{grid-template-columns:1fr;gap:20px}.launch-steps h3{font-size:25px}.booking{padding-block:45px}.booking h2,.gift-layout h2,.schedule-layout h2{font-size:36px}.booking-action .button{width:100%;font-size:13px}.gift-section{padding-block:35px 45px}.gift-layout{gap:30px}.gift-scene{max-width:240px}.gift-scene>strong{font-size:78px}.gift-scene>strong span{font-size:20px}.gift-layout p{font-size:17px}.gift-benefits li{font-size:16px}.launch-cases{padding-top:50px}.learning{padding-block:45px}.learning-specs{padding:23px}.schedule-section{padding-block:45px}.about-grid article{padding:25px}.faq{padding-block:0 50px}.faq summary{font-size:20px;padding:21px 0}.faq details>p{font-size:16px;padding-right:10px}.pricing-notes b{font-size:14px}.hero-program-link{font-size:13px}}
