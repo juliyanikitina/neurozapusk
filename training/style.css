@@ -178,3 +178,9 @@ summary::-webkit-details-marker{display:none}
 
 /* Shared photograph, one continuous scene. */
 .portrait-frame.shared-portrait>img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+
+/* Original supplied photos: no generated face, no crop, no anisotropic scaling. */
+.portrait-frame.original-portraits{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7px;height:auto;min-height:0;background:#171213}
+.portrait-frame.original-portraits>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;transform:none;align-self:center}
+.agent-robot{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.agent-robot circle{fill:currentColor;stroke:none}
