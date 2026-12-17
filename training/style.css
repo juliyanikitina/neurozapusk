@@ -175,3 +175,6 @@ summary::-webkit-details-marker{display:none}
 @media(min-width:801px) and (max-width:1100px){.about-grid{grid-template-columns:1fr}.about-grid .author-card{grid-template-columns:160px minmax(0,1fr);gap:30px}.author-card .author-avatar{width:160px;height:205px}}
 @media(max-width:800px){.about-grid{grid-template-columns:1fr}.about-grid .author-card{grid-template-columns:150px minmax(0,1fr);gap:25px}.author-card .author-avatar{width:150px;height:190px}}
 @media(max-width:520px){.about-grid .author-card{grid-template-columns:95px minmax(0,1fr);gap:18px;padding:21px}.author-card .author-avatar{grid-column:1;grid-row:1;width:95px;height:125px;border-radius:35px 4px 30px 4px}.author-info{display:contents}.author-intro{grid-column:2;grid-row:1;align-self:center}.author-intro .author-role{font-size:10px;line-height:1.5;margin-bottom:9px}.author-info h3{font-size:24px;line-height:1.15;margin:0}.author-info>p,.author-info>.author-proof,.author-info>a{grid-column:1/-1}.author-info .author-proof{margin:0;padding:17px 0}.author-info .author-teaches{margin-bottom:0}.author-info .author-proof strong{font-size:29px}}
+
+/* Shared photograph, one continuous scene. */
+.portrait-frame.shared-portrait>img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
