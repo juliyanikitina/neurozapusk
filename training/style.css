@@ -141,3 +141,18 @@ summary::-webkit-details-marker{display:none}
 .faq details>p{font-size:20px;line-height:1.75;color:#d4c6b5;padding-top:0;padding-bottom:27px}
 .faq summary{font-size:23px}
 @media(max-width:520px){.faq details>p{font-size:18px;line-height:1.7}.faq summary{font-size:21px}.author-avatar{width:180px;height:200px}.schedule-layout h2{font-size:36px}}
+
+/* Keep the portrait above the lettering embedded in the case slide. */
+.irina-proof .case-portrait{position:relative;background:#181313}
+.irina-proof .case-portrait img{position:absolute;height:212%;width:auto;max-width:none;top:0;left:50%;transform:translateX(-50%);object-fit:contain;object-position:center}
+
+/* User-provided light portraits, shared opening composition and individual cards. */
+.portrait-frame.light-portraits{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#d9c6a9}
+.hero-person{position:relative;min-width:0;height:100%;overflow:hidden}
+.hero-person img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-alexander img{transform:scale(1.25);transform-origin:50% 25%}
+.hero-julia img{object-position:50% 20%}
+.author-avatar.light-avatar img{position:static;width:100%;height:100%;max-width:100%;object-fit:cover;transform:none}
+.julia-avatar.light-avatar img{object-position:50% 25%}
+.alexander-avatar.light-avatar img{object-position:50% 24%;transform:scale(1.25);transform-origin:50% 25%}
+.julia-proof .case-portrait img{object-position:50% 26%}
