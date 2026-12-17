@@ -110,3 +110,34 @@ summary::-webkit-details-marker{display:none}
 @media(min-width:801px) and (max-width:1100px){.real-content-stage{height:auto;min-height:400px;padding-inline:14px}.phone-gallery{gap:9px}.phone-shell{border-radius:18px;padding:4px}.phone-shell>img{border-radius:14px}.phone-work-title{font-size:10px}.content-stage-heading>b{font-size:17px}}
 @media(max-width:800px){.real-content-stage{height:auto;min-height:480px;padding-inline:26px}.work-phone{max-width:160px}.phone-gallery{gap:16px}.phone-shell{border-radius:25px;padding:6px}.phone-shell>img{border-radius:19px}.phone-work-title{font-size:12px}.phone-work-type{font-size:10px}.content-stage-heading>b{font-size:21px}.work-stage-caption{font-size:11px!important}}
 @media(max-width:520px){.real-content-stage{height:auto;min-height:440px;padding:21px 0 18px}.content-stage-heading{padding-inline:19px;margin-bottom:17px}.content-stage-heading>b{font-size:19px}.phone-gallery{overflow-x:auto;justify-content:flex-start;gap:14px;padding:5px 20px 10px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}.work-phone{flex:0 0 139px;max-width:139px;scroll-snap-align:center}.phone-shell{border-radius:22px;padding:5px}.phone-shell>img{border-radius:17px}.phone-work-type{font-size:9px;margin-top:11px}.phone-work-title{font-size:11px;min-height:31px}.work-stage-caption{font-size:10px!important;padding-inline:18px;margin-top:9px}.phone-swipe-hint{display:block;text-align:center;font-size:10px;color:#c3a16f;margin-top:10px}.phone-island{height:7px;top:9px}.phone-shell:after{top:60px}}
+/* Review of 17 December: simpler hierarchy, useful gift, clear individual work. */
+.program-section .advanced{padding-top:34px}
+.real-content-stage{padding-top:30px;min-height:390px}
+.implementation-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:32px}
+.implementation-steps article{border-top:1px solid #ba945b55;padding-top:20px}
+.implementation-steps b{color:#c4a06a;font-size:13px;font-weight:400}
+.implementation-steps h3{margin:16px 0;color:#ead6b0;font-size:28px;line-height:1.15}
+.implementation-steps p{font-size:17px;line-height:1.7}
+.price-reference{display:flex;gap:12px;align-items:center;margin-top:27px;color:#bba88f;font-size:14px}
+.price-reference del{font-size:22px;text-decoration-thickness:1px}
+.price-reference+.price{margin-top:7px}
+.plan-bonus{background:linear-gradient(110deg,#5b371b55,#7f571b33);border-color:#d6ad6266;color:#f5d795;font-size:15px}
+.gift-description{margin-top:16px}
+.skill-library{margin-top:40px}
+.skill-library>h3{font-size:28px;color:#efd9b4;margin-bottom:24px}
+.skill-library-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.skill-library details{border:1px solid #a87b454d;background:#211816;padding:20px 23px;border-radius:6px}
+.skill-library summary{font-size:18px;color:#ead2ab;cursor:pointer}
+.skill-library details p{font-size:17px;margin-top:15px;line-height:1.7}
+.konstantin-proof .case-portrait{position:relative;background:#181313}
+.konstantin-proof .case-portrait img{position:absolute;height:177.3%;width:auto;max-width:none;top:-36.1%;left:50%;transform:translateX(-50%);object-fit:contain;object-position:center}
+.learning .section-heading{margin-bottom:40px}
+@media(max-width:800px){.implementation-steps{grid-template-columns:1fr;gap:24px}.implementation-steps h3{font-size:26px}.real-content-stage{min-height:410px}}
+@media(max-width:520px){.program-section .advanced{padding-top:24px}.real-content-stage{min-height:405px;padding-top:23px}.skill-library-grid{grid-template-columns:1fr}.skill-library>h3{font-size:26px}.skill-library details{padding:18px 20px}.price-reference{margin-top:22px}.price-reference del{font-size:21px}}
+
+.author-avatar{position:relative;width:180px;height:200px;overflow:hidden;border:1px solid #ba925a77;border-radius:60px 5px 50px 5px;background:#1a1211;margin-bottom:27px}
+.author-avatar img{position:absolute;max-width:none;width:370px;height:auto;top:-4px}
+.julia-avatar img{left:-190px}.alexander-avatar img{left:-5px}
+.faq details>p{font-size:20px;line-height:1.75;color:#d4c6b5;padding-top:0;padding-bottom:27px}
+.faq summary{font-size:23px}
+@media(max-width:520px){.faq details>p{font-size:18px;line-height:1.7}.faq summary{font-size:21px}.author-avatar{width:180px;height:200px}.schedule-layout h2{font-size:36px}}
