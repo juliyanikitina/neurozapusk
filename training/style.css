@@ -156,3 +156,22 @@ summary::-webkit-details-marker{display:none}
 .julia-avatar.light-avatar img{object-position:50% 25%}
 .alexander-avatar.light-avatar img{object-position:50% 24%;transform:scale(1.25);transform-origin:50% 25%}
 .julia-proof .case-portrait img{object-position:50% 26%}
+
+/* Julia requested a wider portrait crop showing the light blazer in her case. */
+.julia-proof .case-portrait{height:390px}
+.julia-proof .case-portrait img{object-fit:cover;object-position:50% 24%}
+
+/* Compact author cards: portrait on the left, credentials and result on the right. */
+.about-grid{gap:24px}
+.about-grid .author-card{display:grid;grid-template-columns:135px minmax(0,1fr);align-items:start;gap:22px;padding:24px}
+.author-card .author-avatar{width:135px;height:180px;margin:0}
+.author-intro .author-role{font-size:12px;line-height:1.55;display:block;margin-bottom:12px}
+.author-info h3{font-size:27px;line-height:1.15;margin:0 0 16px}
+.author-info>p{font-size:16px;line-height:1.65}
+.author-info .author-proof{margin:18px 0;padding:16px 0}
+.author-info .author-proof strong{font-size:28px}
+.author-info .author-proof span{font-size:14px;line-height:1.6}
+.author-info .author-teaches{margin-bottom:17px}
+@media(min-width:801px) and (max-width:1100px){.about-grid{grid-template-columns:1fr}.about-grid .author-card{grid-template-columns:160px minmax(0,1fr);gap:30px}.author-card .author-avatar{width:160px;height:205px}}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr}.about-grid .author-card{grid-template-columns:150px minmax(0,1fr);gap:25px}.author-card .author-avatar{width:150px;height:190px}}
+@media(max-width:520px){.about-grid .author-card{grid-template-columns:95px minmax(0,1fr);gap:18px;padding:21px}.author-card .author-avatar{grid-column:1;grid-row:1;width:95px;height:125px;border-radius:35px 4px 30px 4px}.author-info{display:contents}.author-intro{grid-column:2;grid-row:1;align-self:center}.author-intro .author-role{font-size:10px;line-height:1.5;margin-bottom:9px}.author-info h3{font-size:24px;line-height:1.15;margin:0}.author-info>p,.author-info>.author-proof,.author-info>a{grid-column:1/-1}.author-info .author-proof{margin:0;padding:17px 0}.author-info .author-teaches{margin-bottom:0}.author-info .author-proof strong{font-size:29px}}
