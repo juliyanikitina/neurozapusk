@@ -184,3 +184,8 @@ summary::-webkit-details-marker{display:none}
 .portrait-frame.original-portraits>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;transform:none;align-self:center}
 .agent-robot{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .agent-robot circle{fill:currentColor;stroke:none}
+
+/* Approved joint portrait and consistent case photo size. */
+.portrait-frame.shared-portrait>img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.julia-proof .case-portrait{height:250px;position:relative;background:#181313}
+.julia-proof .case-portrait img{position:absolute;height:153.6%;width:auto;max-width:none;top:-16%;left:50%;transform:translateX(-50%);object-fit:contain;object-position:center}
