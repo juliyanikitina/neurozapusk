@@ -1,0 +1,15 @@
+/* Real physical phone at the left of the final step, below the service icons. */
+.clear-funnel-arrow{width:39px;margin-left:15px;text-align:center}
+.clear-funnel-step.landing-phone-step{justify-content:flex-start;align-items:center;gap:22px;padding:14px 18px;min-height:0;overflow:hidden}
+.realistic-phone-wrap{width:185px;flex:0 0 185px;position:relative}
+.realistic-phone-wrap>img{display:block;width:245px;height:auto;max-width:none;margin-left:-30px;object-fit:contain;filter:drop-shadow(0 10px 12px #0005)}
+.landing-phone-copy{flex:1;min-width:0}
+.clear-funnel-step .landing-phone-copy>b{color:#f3d9a1;font-size:20px;line-height:1.2}
+.clear-funnel-step .landing-phone-copy>span{display:block;font-size:13px;color:#c5ab7c;margin-top:8px;line-height:1.5}
+.landing-phone-copy>small{display:block;color:#9e875f;font-size:10px;line-height:1.6;margin-top:14px}
+.hero.hero-free{padding-top:40px;padding-bottom:38px}
+.experts-top{padding-top:26px;padding-bottom:40px}
+@media(max-width:1100px){.clear-funnel-step.landing-phone-step{gap:14px;padding-inline:12px}.realistic-phone-wrap{width:160px;flex-basis:160px}.realistic-phone-wrap>img{width:220px;margin-left:-30px}.clear-funnel-step .landing-phone-copy>b{font-size:18px}}
+@media(max-width:800px){.clear-funnel-step.landing-phone-step{gap:28px;padding-inline:25px}.realistic-phone-wrap{width:195px;flex-basis:195px}.realistic-phone-wrap>img{width:255px;margin-left:-30px}.clear-funnel-step .landing-phone-copy>b{font-size:23px}.clear-funnel-step .landing-phone-copy>span{font-size:15px}.landing-phone-copy>small{font-size:12px}}
+@media(max-width:520px){.clear-funnel-arrow{width:34px;margin-left:12px}.clear-funnel-step.landing-phone-step{padding:10px 12px;gap:13px}.realistic-phone-wrap{width:143px;flex-basis:143px}.realistic-phone-wrap>img{width:201px;margin-left:-29px}.clear-funnel-step .landing-phone-copy>b{font-size:18px}.clear-funnel-step .landing-phone-copy>span{font-size:11px}.landing-phone-copy>small{font-size:9px;margin-top:10px}.hero.hero-free{padding-top:31px;padding-bottom:25px}.experts-top{padding-top:20px;padding-bottom:25px}}
+@media(max-width:360px){.realistic-phone-wrap{width:128px;flex-basis:128px}.realistic-phone-wrap>img{width:184px;margin-left:-28px}.clear-funnel-step .landing-phone-copy>b{font-size:16px}.clear-funnel-step.landing-phone-step{gap:9px}}
