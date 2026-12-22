@@ -1,0 +1,70 @@
+/* Expressive expert presentation: warm white, lacquer red and polished gold. */
+:root{--accent:#df1e30;--accent-deep:#ac1527;--bg:#faf6ee;--ink:#271f1a;--muted:#66594d;--gold:#a17a3b;--gold-deep:#81602d;--line:#c7ac7c50}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;background:var(--bg)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.04em}
+.hero h1{font-size:clamp(47px,5.5vw,77px);line-height:1.04;letter-spacing:-.045em}
+.hero .gold,.section-heading .gold,.final-cta .gold{color:var(--accent);background:none;-webkit-text-fill-color:var(--accent)}
+.header{max-width:1260px;border-color:#ac8b5a40}
+.brand-symbol{color:var(--accent)}
+.brand>span:last-child{color:#4b3329}
+.hero{padding-top:48px;padding-bottom:58px;gap:42px;grid-template-columns:1.06fr 1fr}
+.hero:before{background:radial-gradient(ellipse at 92% 18%,#eacda44a,transparent 58%),radial-gradient(ellipse at 8% 95%,#f2ded644,transparent 55%)}
+.hero:after{display:none}
+.hero .eyebrow{display:flex;align-items:center;gap:12px;color:#8f2e31;letter-spacing:.1em}
+.hero .eyebrow:before{content:'';width:30px;height:2px;flex-shrink:0;background:linear-gradient(90deg,#d62336,#d9af61)}
+.hero-subtitle{font-size:18px;line-height:1.65;color:#65564b;max-width:530px}
+.pretraining-description{font-size:17px;margin-top:12px}
+.hero-subtitle strong{color:var(--accent-deep);font-weight:650}
+.hero-program-link{color:#8e2c35;border-color:#c6847c66}
+.button{position:relative;overflow:hidden;border-radius:999px;border:1px solid #b98c46;background:linear-gradient(115deg,#c21329 0%,#ee3544 40%,#c00c26 76%,#e3333e 100%);color:#fffaf0;box-shadow:inset 0 1px 0 #ffe6b077,inset 0 -3px 0 #8e0b2355,0 7px 19px #b71a292c;text-shadow:0 1px 1px #8f132644;min-height:54px;padding:14px 27px;transition:box-shadow .2s,transform .2s}
+.button:hover{background:linear-gradient(115deg,#d31a2f,#f34b52 42%,#c9162b 78%,#e83a43);box-shadow:inset 0 1px 0 #ffe6b088,inset 0 -3px 0 #8e0b2355,0 10px 24px #b71a293d;transform:translateY(-2px)}
+.button-outline{background:#fffcf6;color:#ae2331;text-shadow:none;border-color:#d9898b;box-shadow:inset 0 1px #fff,0 5px 16px #ab273611}
+.header-contact{border-radius:999px;border-color:#d4797f;color:#b11d30;background:#fff9f3;padding:10px 18px;font-weight:600}
+.portrait-frame.shared-portrait{border:1px solid #c09b5f;border-radius:20px;box-shadow:0 18px 48px -24px #ae7f4350;position:relative}
+.portrait-frame.shared-portrait>img{display:block;width:100%;height:auto;object-fit:contain;transform:none}
+.hero-authors{color:#53392b;font-weight:500;margin-top:18px}
+.hero-authors i{color:#ba2739}
+.portrait-caption{color:#8c7257}
+.ai-technology-card{display:flex;align-items:center;gap:19px;margin-top:22px;border:1px solid #c5a06a66;border-radius:18px;background:linear-gradient(115deg,#fffdfa,#f7ecdb);box-shadow:0 9px 22px #8e6e3a0c;overflow:hidden;position:relative}
+.ai-technology-card:after{content:'✦';position:absolute;right:13px;top:11px;color:#be273b;font-size:17px}
+.ai-technology-card>img{width:128px;height:103px;object-fit:cover;object-position:72% 45%;flex-shrink:0;align-self:stretch}
+.ai-technology-card>div{padding:14px 25px 14px 0;min-width:0}
+.ai-technology-card span{display:block;font-size:9px;letter-spacing:.1em;color:#a02f3c;margin-bottom:8px;font-weight:600}
+.ai-technology-card strong{display:block;font:500 24px/1.12 Georgia,serif;color:#5e392b}
+.ai-technology-card small{display:block;margin-top:7px;font-size:12px;line-height:1.5;color:#8b7357}
+.audience-cards article{background:#fffaf3;border-color:#d8b69b70;border-radius:17px;position:relative}
+.audience-number{color:#bd3443;font-family:Georgia,serif;font-size:40px}
+.audience-cards h3{font-family:Georgia,serif;font-size:29px;font-weight:500;color:#432a23}
+.program-section{background:linear-gradient(155deg,#f6ecde,#fffaf3 55%,#f3e7d6);border-color:#d9b7a855}
+.section-heading h2{font-size:clamp(36px,4.2vw,55px)}
+.skill-card,.advanced-card{border-radius:17px;border-color:#d3b89777;box-shadow:0 12px 30px #9f6b2b08;background:#fffaf3}
+.skill-card h3{font-size:27px;color:#432923}
+.advanced-card h3,.monetization-card h3{font-family:Georgia,serif;font-size:30px;font-weight:500;color:#432923}
+.day-label{color:#ad3340}
+.module-result{background:linear-gradient(115deg,#fff5e3,#f7e9d2);border-left-color:#c83242;border-color:#cfac725c}
+.module-result>span{color:#a32b38}
+.agent-initial{background:linear-gradient(135deg,#fff0cf,#cca15b);color:#a22936}
+.team-hub{background:#fff7e8;border-color:#bd374477;color:#a72c3a}
+.funnel-phones,.refined-app-stage,.refined-site-stage,.refined-instagram-stage,.refined-money-stage{border-bottom-color:#cfaa7566}
+.price-card{border-radius:18px;border-color:#d0ad796e}
+.price-card.featured{border-color:#c52639;box-shadow:0 15px 40px #b3223615;background:linear-gradient(145deg,#fffaf0,#f6e5c7)}
+.popular,.recommended-label,.price-badge{background:linear-gradient(115deg,#b5162a,#ea3546,#b6162b);color:#fff8e9;border-color:#c29a55}
+.price-card .price{color:#b52235}
+.pricing-section{background:radial-gradient(ellipse at 50% 5%,#f2d5cb55,transparent 65%),#f7eddf}
+.gift-section{background:linear-gradient(110deg,#f9edd8,#fff9ee);border-color:#ccaa7066}
+.gift-title.gold{color:#8b641f;background:linear-gradient(105deg,#895718,#b4822f 43%,#8d6223);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-family:Georgia,serif;font-size:clamp(35px,4.25vw,57px)}
+.gift-title+ p{color:#6e5844}
+.skill-library details{border-radius:12px;border-color:#d3b78b77}
+.schedule-section{background:linear-gradient(110deg,#f1dfd0,#f9f0e2);border-color:#dfb19f66}
+.about-grid article,.proof-card{border-radius:16px;border-color:#d0ae7a70}
+.about h3,.proof-body h3{font-family:Georgia,serif;font-weight:500}
+.final-cta{border-radius:22px;background:radial-gradient(ellipse at 90% 20%,#eecabf44,transparent 60%),linear-gradient(135deg,#fff6e6,#f3e0c3);border-color:#caa06477}
+.final-cta .eyebrow{color:#af2739}
+dialog{border-radius:22px;border-color:#c79b65;background:linear-gradient(145deg,#fffcf4,#f5e7d0)}
+dialog h2{font-family:Georgia,serif}.dialog-close{color:#ae2939}
+/* More room for the complete app interfaces. */
+.advanced-card>.refined-app-stage{min-height:405px;height:405px}
+.product-phone{height:325px}.team-product .app-team-item{padding-block:9px}.team-product>b{margin-bottom:10px}.team-product .product-button{margin-top:9px}
+@media(max-width:1100px){.hero{gap:28px}.hero h1{font-size:clamp(43px,5.8vw,64px)}.hero-subtitle{font-size:17px}.ai-technology-card{gap:14px}.ai-technology-card>img{width:105px;height:98px}.ai-technology-card strong{font-size:21px}.ai-technology-card small{font-size:11px}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:42px;gap:34px}.hero .eyebrow{justify-content:center}.hero h1{font-size:clamp(49px,8.5vw,72px)}.hero-subtitle{font-size:18px;margin-inline:auto}.hero-portrait{max-width:520px}.ai-technology-card{text-align:left}.ai-technology-card strong{font-size:24px}.ai-technology-card>img{width:130px;height:103px}.audience-cards h3{font-size:31px}}
+@media(max-width:520px){.hero{padding-top:31px;padding-bottom:38px;gap:28px}.hero h1{font-size:clamp(39px,10.8vw,54px);line-height:1.04}.hero .eyebrow{font-size:8px;gap:8px}.hero .eyebrow:before{width:22px}.hero-subtitle{font-size:16px;line-height:1.65;margin-top:22px}.pretraining-description{font-size:16px;margin-top:11px}.hero-copy .button{margin-top:24px}.ai-technology-card{gap:12px;margin-top:19px;border-radius:14px}.ai-technology-card>img{width:94px;height:103px}.ai-technology-card strong{font-size:20px}.ai-technology-card span{font-size:8px;margin-bottom:7px}.ai-technology-card small{font-size:10px;margin-top:6px}.ai-technology-card>div{padding-right:17px}.ai-technology-card:after{font-size:13px;right:9px;top:8px}.hero-authors{font-size:12px;gap:10px}.portrait-caption{font-size:9px}.section-heading h2{font-size:36px}.advanced-card h3,.monetization-card h3{font-size:29px}.skill-card h3{font-size:28px}.audience-cards h3{font-size:29px}.gift-title.gold{font-size:34px}.advanced-card>.refined-app-stage{height:405px;min-height:405px}.product-phone{height:325px}.final-cta h2{font-size:36px}}

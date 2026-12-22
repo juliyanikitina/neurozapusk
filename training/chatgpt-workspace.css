@@ -1,0 +1,34 @@
+/* White ChatGPT workspace, drawn as an illustrative laptop screen. */
+.skill-card .chatgpt-workspace{display:flex;align-items:center;justify-content:center;isolation:auto;padding:21px 13px 15px;background:radial-gradient(ellipse at 50% 95%,#dac7a850,transparent 65%),#f4ecdf;min-height:290px;height:290px}
+.chatgpt-laptop{width:100%;max-width:460px;filter:drop-shadow(0 13px 11px #8d79572b)}
+.chatgpt-screen{display:grid;grid-template-columns:29% 71%;height:234px;background:#fff;border:7px solid #494640;border-top-width:10px;border-bottom-width:10px;border-radius:10px 10px 5px 5px;overflow:hidden;text-align:left;position:relative}
+.chatgpt-screen:before{content:'';position:absolute;top:-7px;left:50%;height:3px;width:3px;border-radius:50%;background:#151515}
+.chatgpt-sidebar{background:#f5f5f3;color:#4b4b47;display:flex;flex-direction:column;min-width:0;padding:9px 5px 7px;font:7px/1.5 Arial,sans-serif;overflow:hidden}
+.mock-sidebar-top{display:flex;justify-content:space-between;align-items:center;padding:0 3px 7px;color:#363631;font-size:12px}
+.mock-new-chat{font-weight:600;white-space:nowrap;margin:1px 0 15px;padding-inline:3px}
+.chatgpt-sidebar>small{font-size:6px;color:#7a7a74;margin:0 3px 5px}
+.chatgpt-sidebar>span{display:block;white-space:nowrap;padding:5px 4px;overflow:hidden;text-overflow:ellipsis;border-radius:4px;line-height:1.35}
+.mock-chat-selected{background:#e8e8e4;color:#292925}
+.mock-account{display:flex;align-items:center;gap:4px;margin-top:auto;padding-top:10px;white-space:nowrap}
+.mock-account i{display:grid;place-items:center;width:15px;height:15px;border-radius:50%;background:#d4c2a0;color:#574422;font-size:7px;font-style:normal}
+.mock-account b{margin-left:auto;font-size:10px;font-weight:400}
+.chatgpt-dialogue{display:flex;flex-direction:column;min-width:0;background:#fff;color:#2d2d2a;padding:8px 9px 3px;font:7px/1.5 Arial,sans-serif}
+.mock-chat-header{display:flex;justify-content:space-between;align-items:center;color:#66665f;margin-bottom:16px;flex-shrink:0}
+.mock-chat-header>b{color:#2c2c28;font-size:10px}.mock-chat-header>b>span{font-size:8px;font-weight:400;color:#88887e}
+.mock-messages{display:flex;flex-direction:column;gap:9px}
+.mock-user-bubble{align-self:flex-end;background:#f1f1ef;border-radius:9px 9px 3px 9px;max-width:90%;padding:6px 8px;line-height:1.5}
+.mock-assistant-message{display:flex;gap:6px;align-items:flex-start}
+.mock-assistant-mark{font-size:14px;color:#262622;line-height:1.3}
+.mock-assistant-message>div{flex:1;min-width:0}
+.mock-assistant-message b{font-size:7px;font-weight:600}
+.skill-card .mock-assistant-message p{color:#4b4b45;font:7px/1.5 Arial,sans-serif;margin:3px 0 4px;max-width:none}
+.mock-assistant-message ol{padding-left:12px;margin:0}.mock-assistant-message li{padding-left:0;margin-bottom:3px}
+.mock-message-actions{font-size:8px;color:#8b8b82;margin-left:20px;line-height:1}
+.mock-composer{margin-top:auto;flex-shrink:0;border:1px solid #e8e8e3;border-radius:12px;background:#fafaf8;padding:6px 8px 5px;color:#8a8a82;box-shadow:0 2px 6px #00000005}
+.mock-composer>div{display:flex;justify-content:space-between;align-items:center;margin-top:3px}.mock-composer b{font-size:11px;color:#62625a;font-weight:400}.mock-composer i{display:grid;place-items:center;background:#292923;color:#fff;border-radius:50%;width:13px;height:13px;font-size:9px;font-style:normal}
+.mock-example-label{text-align:center;color:#99998d;font-size:5px;line-height:1.4;padding-top:3px}
+.chatgpt-laptop-base{height:7px;background:linear-gradient(#d7d2c8,#a49d90 65%,#756f65);margin-inline:-6px;border-radius:1px 1px 45% 45%;box-shadow:0 1px 1px #8a8171}
+.chatgpt-laptop-base i{display:block;width:24%;height:3px;background:#a49c8b;border-radius:0 0 6px 6px;margin:auto}
+@media(min-width:801px) and (max-width:1100px){.skill-card .chatgpt-workspace{padding-inline:7px}.chatgpt-screen{grid-template-columns:27% 73%;border-width:5px}.chatgpt-dialogue{padding-inline:6px}.chatgpt-sidebar{font-size:6px}.mock-new-chat{font-size:6px}}
+@media(max-width:800px){.skill-card .chatgpt-workspace{height:360px;padding:24px}.chatgpt-screen{height:290px}.chatgpt-sidebar{font-size:9px;padding:13px 8px}.mock-sidebar-top{font-size:15px}.mock-new-chat{font-size:9px}.chatgpt-sidebar>small{font-size:8px}.chatgpt-sidebar>span{padding:7px 5px}.mock-account{font-size:9px}.chatgpt-dialogue{font-size:10px;padding:13px 14px 5px}.mock-chat-header>b{font-size:13px}.mock-chat-header{margin-bottom:20px}.mock-assistant-message b,.skill-card .mock-assistant-message p{font-size:10px}.mock-user-bubble{padding:8px 10px}.mock-assistant-mark{font-size:19px}.mock-composer{padding:8px 10px}.mock-example-label{font-size:6px}}
+@media(max-width:520px){.skill-card .chatgpt-workspace{height:300px;min-height:300px;padding:20px 10px}.chatgpt-screen{height:248px;grid-template-columns:28% 72%;border-width:6px;border-top-width:9px;border-bottom-width:9px}.chatgpt-sidebar{font-size:7px;padding:10px 5px}.mock-sidebar-top{font-size:12px}.mock-new-chat{font-size:7px;margin-bottom:14px}.chatgpt-sidebar>small{font-size:6px}.chatgpt-sidebar>span{padding:6px 4px}.mock-account{font-size:7px}.chatgpt-dialogue{font-size:8px;padding:9px 8px 4px}.mock-chat-header>b{font-size:11px}.mock-chat-header{margin-bottom:15px}.mock-user-bubble{padding:7px 8px}.mock-assistant-message b,.skill-card .mock-assistant-message p{font-size:8px}.mock-assistant-message li{line-height:1.5}.mock-assistant-mark{font-size:15px}.mock-composer{padding:6px 8px}.mock-example-label{font-size:5px}}
