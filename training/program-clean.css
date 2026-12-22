@@ -1,0 +1,22 @@
+/* Text-led program. Only the two specifically requested physical device images remain. */
+.program-clean .skills-grid{align-items:stretch}
+.program-clean .skill-card{padding:25px 0 26px;justify-content:flex-start}
+.program-clean .skill-card>.day-label{margin:0 auto 19px}
+.program-clean .skill-card>h3{margin-top:0;font-size:28px;line-height:1.15;min-height:64px;display:flex;align-items:center;justify-content:center}
+.program-clean .skill-card>.module-result{margin-top:20px;flex:1}
+.program-clean .module-lessons{margin-top:15px}
+.program-clean .advanced-grid{align-items:stretch}
+.program-clean .advanced-card{padding:0;gap:0;display:flex;flex-direction:column}
+.program-clean .advanced-card>.module-copy{padding:28px 30px 30px;flex:1}
+.program-clean .advanced-card h3{line-height:1.15}
+.program-clean .advanced-card .module-copy>p{margin-bottom:20px}
+.program-clean .device-preview{position:relative;width:100%;height:auto;min-height:0;overflow:hidden;border-bottom:1px solid #c59a3d55;background:#18130e}
+.program-clean .device-preview>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:#18130e;border-radius:0;filter:none;transform:none}
+.device-product-link{position:absolute;bottom:13px;left:15px;font-size:11px;line-height:1.4;padding:7px 12px;border-radius:999px;background:linear-gradient(112deg,#bb7a0a,#fff0a5 42%,#e0a51c 66%,#ffda67);border:1px solid #c89b34;color:#402600;box-shadow:0 3px 9px #0005;font-weight:600}
+.program-clean .monetization-card{display:block;grid-column:span 2;padding:0;background:linear-gradient(140deg,#211b12,#14120f);border-color:#b78a374f;border-radius:15px}
+.program-clean .monetization-card>.module-copy{padding:28px 30px 0}
+.program-clean .monetization-card>ul{padding:15px 30px 28px;margin:0}
+.program-clean .monetization-card h3{color:#f0d39a;margin:13px 0 19px}
+.program-clean .monetization-card .module-result{margin-top:20px}
+@media(max-width:800px){.program-clean .skill-card>h3{min-height:0;font-size:30px}.program-clean .advanced-card>.module-copy{padding:27px 29px}.program-clean .monetization-card{grid-column:1}}
+@media(max-width:520px){.program-clean .skill-card{padding-top:23px;padding-bottom:24px}.program-clean .skill-card>h3{font-size:28px;min-height:0}.program-clean .advanced-card>.module-copy{padding:24px 23px}.program-clean .monetization-card>.module-copy{padding:24px 23px 0}.program-clean .monetization-card>ul{padding:15px 23px 25px}.device-product-link{font-size:10px;padding:5px 10px;bottom:10px;left:12px}}
