@@ -13,3 +13,6 @@
 @media(max-width:800px){.clear-funnel-step.landing-phone-step{gap:28px;padding-inline:25px}.realistic-phone-wrap{width:195px;flex-basis:195px}.realistic-phone-wrap>img{width:255px;margin-left:-30px}.clear-funnel-step .landing-phone-copy>b{font-size:23px}.clear-funnel-step .landing-phone-copy>span{font-size:15px}.landing-phone-copy>small{font-size:12px}}
 @media(max-width:520px){.clear-funnel-arrow{width:34px;margin-left:12px}.clear-funnel-step.landing-phone-step{padding:10px 12px;gap:13px}.realistic-phone-wrap{width:143px;flex-basis:143px}.realistic-phone-wrap>img{width:201px;margin-left:-29px}.clear-funnel-step .landing-phone-copy>b{font-size:18px}.clear-funnel-step .landing-phone-copy>span{font-size:11px}.landing-phone-copy>small{font-size:9px;margin-top:10px}.hero.hero-free{padding-top:31px;padding-bottom:25px}.experts-top{padding-top:20px;padding-bottom:25px}}
 @media(max-width:360px){.realistic-phone-wrap{width:128px;flex-basis:128px}.realistic-phone-wrap>img{width:184px;margin-left:-28px}.clear-funnel-step .landing-phone-copy>b{font-size:16px}.clear-funnel-step.landing-phone-step{gap:9px}}
+
+/* Compact signup buttons, including narrow screens. */
+.hero-free .hero-copy>.button,.final-cta>.button{width:fit-content;max-width:100%;min-width:0;min-height:48px;padding:12px 24px;font-size:14px;align-self:flex-start;justify-self:start}
