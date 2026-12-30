@@ -77,3 +77,33 @@ body.training-page{background:#fffdf9;color:#342421}
 @media(max-width:1100px){.training-page .experts-top .author-card{grid-template-columns:85px minmax(0,1fr);gap:16px;padding:22px}.training-page .experts-top .author-avatar{width:85px;height:110px}.training-page .experts-top .author-info h3{font-size:23px}}
 @media(max-width:800px){.training-page .hero h1{font-size:clamp(48px,8vw,67px)}.training-page .hero.hero-free{padding-block:43px}.training-page .hero:after{font-size:27px;right:5%;top:35px}.training-page .experts-top .author-card{grid-template-columns:100px minmax(0,1fr);padding:23px;gap:20px}.training-page .experts-top .author-avatar{width:100px;height:125px}.program-format{grid-template-columns:1fr;gap:16px;margin-bottom:25px}.program-format>div{display:grid;grid-template-columns:170px 1fr;gap:15px}.program-format b{margin-bottom:0}.learning-format{gap:14px}.training-page .price-purpose{min-height:0}}
 @media(max-width:520px){.training-page .header{flex-wrap:wrap;gap:14px;padding-top:18px;padding-bottom:18px}.training-page .header-contact{font-size:11px;padding:8px 13px}.training-page .hero.hero-free{padding:38px 20px 32px}.training-page .hero h1{font-size:clamp(43px,11vw,56px)}.training-page .hero-subtitle{font-size:16px;line-height:1.7;margin-top:19px}.training-page .hero .eyebrow{font-size:8px}.hero-outcomes{gap:7px;margin-top:22px}.hero-outcomes span{font-size:10px;padding:7px 9px}.training-page .hero:after{display:none}.training-page .experts-top{padding-block:28px}.training-page .experts-top .author-card{display:grid;grid-template-columns:95px minmax(0,1fr);padding:21px;gap:17px}.training-page .experts-top .author-avatar{width:95px;height:120px}.training-page .experts-top .author-info h3{font-size:25px}.training-page .experts-top .author-role{font-size:9px}.training-page .experts-top .author-info>p{font-size:14px;line-height:1.7}.training-page .section-heading h2{font-size:33px}.training-page .audience-cards article{padding:26px}.training-page .audience-cards h3{font-size:27px}.training-page .audience-cards p{font-size:15px}.program-format>div{display:block}.program-format b{margin-bottom:5px}.training-page .program-clarification{font-size:16px}.training-page .program-clean .skill-card>h3{font-size:27px}.training-page .module-result p{font-size:16px!important}.training-page .advanced-card h3,.training-page .monetization-card h3{font-size:27px}.learning-format{display:grid;grid-template-columns:1fr;gap:10px;margin-block:20px 28px}.learning-format span{max-width:100%;text-align:left;padding-left:13px;border-left:2px solid #c73143}.training-page .price-card{padding:29px 24px}.training-page .price-card h3{font-size:35px}.training-page .price-card .price{font-size:45px}.training-page .price-card li{font-size:14px}.training-page .price-purpose{font-size:15px}.training-page .final-cta{margin-top:30px;margin-bottom:30px;border-radius:18px}.training-page .final-cta h2{font-size:35px}}
+
+/* Explicit, fully visible curriculum with larger type. */
+.training-page .program-section .section-heading h2{font-size:clamp(37px,4.2vw,54px);line-height:1.15}
+.training-page .program-clarification{font-size:19px;line-height:1.85;max-width:980px}
+.training-page .program-clarification b{color:#9c1d2e;font-weight:650}
+.training-page .program-clean .skills-grid{grid-template-columns:1fr;gap:25px}
+.training-page .program-clean .skill-card{display:block;text-align:left;padding:30px 35px}
+.training-page .program-clean .skill-card>.day-label{margin:0 0 9px;max-width:100%;width:max-content}
+.training-page .program-clean .skill-card>h3{display:block;min-height:0;width:auto;margin:12px 0 20px;font-size:32px;line-height:1.2}
+.training-page .module-plan{font-size:15px!important;line-height:1.6;color:#9a732d!important;margin:5px 0 13px!important}
+.training-page .program-clean .skill-card>.module-result{margin:0 0 20px;padding:20px 23px}
+.training-page .program-clean .module-result p{font-size:18px!important;line-height:1.75!important}
+.training-page .module-result>span{font-size:12px}
+.training-page .program-clean .module-lessons{margin:20px 0 0;border-top:1px solid #eadbbf;padding-top:18px}
+.training-page .program-clean .module-lessons h4{margin:0;font-size:19px;color:#a41d30;font-weight:650;padding:0;border:0}
+.training-page .module-lessons summary::-webkit-details-marker{display:none}
+.training-page .module-lessons summary:after{display:none}
+.training-page .program-clean .module-points{margin:15px 0 0;padding:0;width:auto}
+.training-page .program-clean .module-points li{font-size:17px;line-height:1.75;margin-bottom:9px}
+.training-page .program-clean .advanced-grid{grid-template-columns:1fr;gap:26px}
+.training-page .program-clean .advanced-card>.module-copy{padding:30px 35px}
+.training-page .program-clean .advanced-card h3,.training-page .program-clean .monetization-card h3{font-size:32px;line-height:1.2}
+.training-page .program-clean .module-copy>p{font-size:18px;line-height:1.75}
+.training-page .program-clean .device-preview{max-height:380px}
+.training-page .program-clean .device-preview>img{max-height:380px;aspect-ratio:auto;object-fit:contain}
+.training-page .program-clean .monetization-card{grid-column:1}
+.training-page .program-clean .monetization-card>.module-copy{padding:30px 35px 0}
+.training-page .program-clean .monetization-card>ul{padding:20px 35px 30px;margin:0}
+.individual-lessons{padding:20px 0 30px}.individual-lessons h4{font-size:19px;color:#a41d30;margin:0 0 15px}
+@media(max-width:520px){.training-page .program-section .section-heading h2{font-size:36px}.training-page .program-clarification{font-size:17px;line-height:1.85}.training-page .program-clean .skill-card{padding:25px 23px}.training-page .program-clean .skill-card>h3,.training-page .program-clean .advanced-card h3,.training-page .program-clean .monetization-card h3{font-size:29px}.training-page .program-clean .advanced-card>.module-copy{padding:26px 23px}.training-page .program-clean .module-result p{font-size:17px!important}.training-page .program-clean .module-points li{font-size:16px}.training-page .program-clean .module-copy>p{font-size:17px}.training-page .program-clean .monetization-card>.module-copy{padding:26px 23px 0}.training-page .program-clean .monetization-card>ul{padding:18px 23px 26px}.training-page .program-clean .skill-card>.module-result{padding:17px 18px}.training-page .module-plan{font-size:14px!important}}
