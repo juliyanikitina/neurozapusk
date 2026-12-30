@@ -17,3 +17,28 @@
 
 .intro>.hosts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 30px;padding:0 0 24px;border-bottom:1px solid var(--border)}.intro>.hosts article{align-items:center;gap:12px;min-width:0}.intro>.hosts img{width:62px;height:62px;flex:0 0 62px;border-radius:50%;object-fit:cover;object-position:center 25%;border:1px solid #d5a54588}.intro>.hosts b{font-size:14px}.intro>.hosts p{font-size:11px;line-height:1.5}@media(max-width:900px){.intro>.hosts{gap:12px}.intro>.hosts img{width:48px;height:48px;flex-basis:48px}.intro>.hosts b{font-size:12px}.intro>.hosts p{font-size:10px}}@media(max-width:400px){.intro>.hosts{grid-template-columns:1fr;gap:14px}.intro>.hosts img{width:52px;height:52px;flex-basis:52px}.intro>.hosts b{font-size:14px}.intro>.hosts p{font-size:11px}}
 
+
+/* Holiday registration: white, festive red and warm gold */
+:root{color-scheme:light;--gold:#967021;--muted:#71675e;--border:#d8c6a766}
+body{background:#fffaf2;color:#302822;background-image:radial-gradient(ellipse at 0 0,#f5dcdf80,transparent 48%),radial-gradient(ellipse at 100% 35%,#f1dfb85c,transparent 50%)}
+header,main,footer{position:relative;z-index:1}
+.wordmark{color:#b41f2d}.wordmark span{color:#66513b}.season{font-size:12px;color:#91733d}
+h1{font-weight:800}h1 span{color:#b41f2d}.lead{color:#61564c}
+.event-date{color:#b41f2d;margin-bottom:10px}.event-time{font-size:clamp(19px,2.3vw,26px);font-weight:700;margin:0 0 25px;color:#8b672a}
+.eyebrow{color:#876527}.eyebrow i{background:#bb2635;box-shadow:none}
+.topics b{color:#b41f2d}.topics strong,.hosts p{color:#71675e}
+.intro>.hosts img{border:2px solid #dec99c;background:white}
+.registration{background:#fffefa;border:1px solid #dfcda7;box-shadow:0 16px 60px #735b2210;border-radius:25px}
+.card-label{color:#a2212d;background:#f8e9e7;border-radius:8px;padding:9px 11px;line-height:1.5}
+input:not([type=checkbox]),select{background:#fff;color:#342d27;border-color:#dacdbb}
+input::placeholder{color:#9a9086}input:focus,select:focus{border-color:#bd2635;box-shadow:0 0 0 3px #b8202c12}
+.choice{background:#fffdf8;border-color:#e1d6c2}.choice:has(input:checked){border-color:#ba2735;background:#fcf0ec}
+input[type=checkbox]{accent-color:#b8202c}
+.consent,.under-button,.hint,label small{color:#786d61}.consent a{color:#8c5625}
+.gold-button{background:linear-gradient(110deg,#c29435,#ffe6a2 43%,#dbb04d 75%,#f2d47f);border-color:#c49b43;box-shadow:inset 0 2px #fff5cc,inset 0 -2px #af7f2670,0 3px #ad7c2d,0 8px 22px #aa7b211a;color:#51360a}
+.error{color:#b8202c}#success p{color:#62594e}footer{color:#817466}
+.snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.snow span{position:absolute;left:var(--x);top:-40px;color:#ccb67e;opacity:.35;font-size:18px;animation:snowfall var(--duration) linear infinite;animation-delay:var(--delay)}
+@keyframes snowfall{to{transform:translate(30px,110vh) rotate(100deg)}}
+@media(prefers-reduced-motion:reduce){.snow span{animation:none;top:12%}.registration{animation:none}}
+@media(max-width:700px){.season{max-width:130px;text-align:right;font-size:10px}.event-date{margin-bottom:8px}.event-time{margin-bottom:22px}.registration{margin-top:26px}.snow span{opacity:.22}.intro>.hosts{gap:12px}}
